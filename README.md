@@ -7,7 +7,7 @@
 - <b> Linux Log Analysis & SIEM Automation</b>
   - [Linux Log Analysis & SIEM Automation] [(https://github.com/)](https://github.com/OgaldT/Linux-Log-File-Analysis-Automation-SIEM-Visualization)
 - <b> Network Scanning and Host Enumeration with Nmap</b>
-  - [Nmap-Based Network Reconnaissance] (https://github.com/)
+  - [Nmap-Based Network Reconnaissance] [(https://github.com/)](https://github.com/OgaldT/Network-Scanning-and-Host-Enumeration-with-Nmap)
 - <b> Web Application Scanning with OWASP ZAP</b>
   - [Web App Security Scans (ZAP)](https://github.com/)
 
