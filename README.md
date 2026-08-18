@@ -5,7 +5,7 @@
 - <b> Active Directory Lab Environment Using Hyper V</b>
   - [Active Directory Home Lab ]([https://github.com/](https://github.com/Inknerd702/Active-Directory-Lab-Environment-)
 - <b> Linux Log Analysis & SIEM Automation</b>
-  - [Linux Log Analysis & SIEM Automation] (https://github.com/)
+  - [Linux Log Analysis & SIEM Automation] [(https://github.com/)](https://github.com/OgaldT/Linux-Log-File-Analysis-Automation-SIEM-Visualization)
 - <b> Network Scanning and Host Enumeration with Nmap</b>
   - [Nmap-Based Network Reconnaissance] (https://github.com/)
 - <b> Web Application Scanning with OWASP ZAP</b>
